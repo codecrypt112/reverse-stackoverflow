@@ -1,0 +1,55 @@
+{
+  "name": "reverse-stackoverflow",
+  "version": "2.0.0",
+  "description": "The AI that questions YOUR code! A fun, chat-based code reviewer that asks junior-dev-friendly questions about your codebase.",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "reverse-stackoverflow": "./src/index.js"
+  },
+  "scripts": {
+    "reverse-stackoverflow": "node src/index.js",
+    "start": "node src/index.js",
+    "demo": "node examples/demo.js"
+  },
+  "keywords": [
+    "code-review",
+    "code-quality",
+    "ai",
+    "chat",
+    "developer-tools",
+    "code-analysis",
+    "learning",
+    "junior-developer",
+    "interactive",
+    "cli",
+    "terminal",
+    "ascii-art",
+    "fun",
+    "education"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/reverse-stackoverflow.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/reverse-stackoverflow/issues"
+  },
+  "homepage": "https://github.com/yourusername/reverse-stackoverflow#readme",
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "glob": "^10.3.10",
+    "chokidar": "^3.5.3"
+  },
+  "files": [
+    "src/",
+    "examples/",
+    "docs/",
+    "README.md",
+    "LICENSE"
+  ]
+}

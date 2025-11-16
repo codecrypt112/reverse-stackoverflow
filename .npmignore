@@ -1,0 +1,21 @@
+# Development files
+examples/
+docs/
+src/core/simple-questions.js
+*.md
+!README.md
+!LICENSE
+
+# Test files
+test/
+*.test.js
+*.spec.js
+
+# Build files
+.DS_Store
+.env
+*.log
+
+# Git
+.git/
+.gitignore
