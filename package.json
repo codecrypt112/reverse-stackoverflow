@@ -30,20 +30,21 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/reverse-stackoverflow.git"
+    "url": "git+https://github.com/codecrypt112/reverse-stackoverflow.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/reverse-stackoverflow/issues"
+    "url": "https://github.com/codecrypt112/reverse-stackoverflow/issues"
   },
-  "homepage": "https://github.com/yourusername/reverse-stackoverflow#readme",
-  "author": "Your Name",
+  "homepage": "https://github.com/codecrypt112/reverse-stackoverflow#readme",
+  "author": "codecrypt112",
   "license": "MIT",
   "engines": {
     "node": ">=18.0.0"
   },
   "dependencies": {
     "glob": "^10.3.10",
-    "chokidar": "^3.5.3"
+    "chokidar": "^3.5.3",
+    "undici": "^6.0.0"
   },
   "files": [
     "src/",

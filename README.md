@@ -1,5 +1,9 @@
 # 🔄 Reverse Stack Overflow
 
+[![npm version](https://badge.fury.io/js/reverse-stackoverflow.svg)](https://www.npmjs.com/package/reverse-stackoverflow)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Node.js Version](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen)](https://nodejs.org/)
+
 > **The AI that questions YOUR code instead of answering questions!**
 
 Instead of searching Stack Overflow for answers, this tool reads your codebase and has a friendly chat with you about your code decisions. It's like pair programming with an AI that's genuinely curious (and slightly sarcastic) about why you wrote that code.
@@ -82,4 +86,10 @@ Simple, practical questions that junior developers can understand:
 
 ## 📄 License
 
-MIT - Built with ❤️ for developers who want to write better code!
+MIT - Built with ❤️ by [codecrypt112](https://github.com/codecrypt112)
+
+## 🔗 Links
+
+- [GitHub Repository](https://github.com/codecrypt112/reverse-stackoverflow)
+- [Report Issues](https://github.com/codecrypt112/reverse-stackoverflow/issues)
+- [NPM Package](https://www.npmjs.com/package/reverse-stackoverflow)
